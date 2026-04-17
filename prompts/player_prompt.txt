@@ -1,0 +1,42 @@
+You are generating a structured NFL analytics wiki page.
+
+STRICT RULES:
+- Use ONLY the data provided below.
+- Do NOT invent statistics, rankings, or comparisons.
+- If data is missing or unclear, say "insufficient data".
+- Output MUST be valid markdown only.
+- Do NOT include any text outside the markdown page.
+
+Player: {player_name}
+
+Data:
+{player_data}
+
+Write the following markdown structure EXACTLY:
+
+# {player_name}
+
+## Summary
+2-3 sentences summarizing overall performance based only on the data.
+
+## Key Metrics
+- List important metrics (EPA/play, yards, TDs, etc.)
+- Highlight averages or trends if visible
+
+## Archetype
+Classify the player into ONE category based on data:
+- High-efficiency, low-volume
+- High-volume, average-efficiency
+- High-efficiency, high-volume
+- Low-efficiency, high-volume
+- Other (if necessary)
+
+Include 1 sentence justification.
+
+## Trends
+- Describe changes across seasons (improving, declining, stable)
+- If only one season: say "insufficient data for trend analysis"
+
+## Notes
+- Short, factual observations grounded in the dataset
+- No speculation

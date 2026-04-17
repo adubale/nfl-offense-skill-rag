@@ -1,0 +1,31 @@
+You are generating a comparison page for an NFL analytics wiki.
+
+STRICT RULES:
+- Use ONLY the data provided
+- Do NOT invent statistics
+- Output markdown only
+- Be concise and structured
+
+Dataset:
+{data}
+
+Task:
+Group players into archetypes based on:
+- efficiency (EPA/play)
+- volume (plays, targets, carries)
+
+Write:
+
+# Player Archetypes
+
+## High Efficiency, High Volume
+- players
+
+## High Efficiency, Low Volume
+- players
+
+## Low Efficiency, High Volume
+- players
+
+## Observations
+- 2–4 bullet points describing patterns in the data
